@@ -1,0 +1,8 @@
+[
+  {"case_id": "charge_pairs", "title": "Calibration pair counting", "pattern": "Two pointers", "difficulty": "Intermediate"},
+  {"case_id": "clean_span", "title": "Capture window selection", "pattern": "Sliding window", "difficulty": "Foundational"},
+  {"case_id": "batch_capacity", "title": "Archive batch capacity", "pattern": "Binary search", "difficulty": "Intermediate"},
+  {"case_id": "signal_hops", "title": "Minimum Hops for a Relay Signal", "pattern": "Graph traversal", "difficulty": "Intermediate"},
+  {"case_id": "audit_slots", "title": "Scheduling Calibration Audits", "pattern": "Greedy", "difficulty": "Intermediate"},
+  {"case_id": "battery_route", "title": "Minimum Battery Cost Along a Survey Route", "pattern": "Dynamic programming", "difficulty": "Foundational"}
+]
